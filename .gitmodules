@@ -1,0 +1,12 @@
+[submodule "glad"]
+	path = glad
+	url = ../../ca2/glad_3.1
+	branch = main
+[submodule "ktx"]
+	path = ktx
+	url = ../ktx
+	branch = main
+[submodule "assimp"]
+	path = assimp
+	url = ../assimp
+	branch = main
